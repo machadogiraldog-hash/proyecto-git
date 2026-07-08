@@ -1,0 +1,14 @@
+ Iteración 1
+
+Las dos tareas que realizaría primero son:
+
+1. Permitir el registro de incidencias por parte de los ciudadanos.
+2. Configurar el envío de una notificación en Telegram cuando se registre un nuevo reporte.
+
+Estas tareas son las más importantes porque permiten recibir información y avisar rápidamente al equipo encargado.
+
+Definición de terminado:
+
+- La funcionalidad funciona correctamente.
+- Fue probada.
+- Quedó registrada en GitHub.
