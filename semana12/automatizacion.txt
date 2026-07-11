@@ -1,0 +1,10 @@
+ Automatización con n8n o Telegram:
+
+Evento:
+Cuando un ciudadano registra una nueva causa en la plataforma.
+
+Mensaje enviado:
+"Nueva causa registrada en Petición en 3 Clics. La comunidad puede conocerla y brindar su apoyo."
+
+Información que no debe enviarse:
+No se deben compartir cédulas, teléfonos, direcciones, contraseñas ni datos personales sensibles.
